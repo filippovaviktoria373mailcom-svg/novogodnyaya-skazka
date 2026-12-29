@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183d32">
+<title>Новогодняя сказка для моей бусинки ✨</title>
+<style>
+:root{--forest:#183d32;--deep:#102b25;--mint:#dce9d9;--cream:#fff8e9;--gold:#e8c879;--red:#a84b45;--ink:#294139;--muted:#6d8174}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 15% 10%,#f8f0d9 0,transparent 28%),linear-gradient(135deg,#e7efe2,#f8eedc 55%,#e6eee5);min-height:100vh}
+button,input,textarea{font:inherit}button{cursor:pointer}.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.flake{position:absolute;top:-20px;color:#fff;text-shadow:0 0 8px #fff;animation:fall linear infinite;opacity:.85}@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg)}}
+header{position:relative;z-index:6;display:flex;justify-content:space-between;align-items:center;padding:15px clamp(16px,5vw,60px);background:#15372eea;color:#fff8e9;border-bottom:1px solid #e8c87966}
+.brand{font-size:1.05rem;letter-spacing:.04em}.admin-link{background:transparent;color:#f5dfaa;border:1px solid #d6bd7c;border-radius:30px;padding:9px 14px;font-size:.9rem}
+main{max-width:980px;margin:0 auto;padding:30px 18px 70px;position:relative;z-index:2}.page{display:none;animation:appear .65s ease both}.page.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero{text-align:center;padding:clamp(35px,8vw,85px) 20px 45px}.eyebrow{color:#a47731;text-transform:uppercase;letter-spacing:.22em;font-size:.76rem}.hero h1{font-size:clamp(2.5rem,8vw,5.5rem);line-height:1.02;color:var(--forest);margin:18px 0}.hero p{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:650px;margin:0 auto 28px;line-height:1.65}.ornament{font-size:clamp(2.5rem,7vw,4.7rem);letter-spacing:.12em;animation:sway 4s ease-in-out infinite}@keyframes sway{50%{transform:rotate(3deg) scale(1.04)}}
+.scene{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:25px 0}.scene span{font-size:clamp(2.5rem,7vw,4.2rem);display:inline-block;filter:drop-shadow(0 8px 7px #183d3222);animation:bob 3s ease-in-out infinite}.scene span:nth-child(2n){animation-delay:.7s}@keyframes bob{50%{transform:translateY(-12px) rotate(5deg)}}
+.panel{background:#fffaf0e8;border:1px solid #d9c99d;border-radius:26px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 55px #29413916;backdrop-filter:blur(5px)}.panel h2{text-align:center;color:var(--forest);font-size:clamp(1.8rem,4vw,2.8rem);margin:8px 0 14px}.lead{text-align:center;line-height:1.7;max-width:720px;margin:0 auto 25px}.branch{max-width:760px;margin:24px auto;padding:20px 22px;border-left:4px solid #66866b;border-radius:0 18px 18px 0;background:linear-gradient(90deg,#e6eee0,#fff9ec);line-height:1.8;font-size:1.1rem;position:relative}.branch:before{content:"🌲";position:absolute;left:-18px;top:-20px;font-size:1.5rem}.branch p{margin:0 0 10px}.branch p:last-child{margin:0}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:0;border-radius:40px;padding:14px 28px;color:#fff8e9;background:linear-gradient(135deg,#285b47,#173b30);box-shadow:0 8px 20px #173b3033;transition:.25s;letter-spacing:.03em}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 25px #173b3044}.btn.gold{background:linear-gradient(135deg,#d9b45f,#a8792e);color:#fff}.btn.light{background:#e8eee4;color:var(--forest);border:1px solid #c5d3c2;box-shadow:none}.btn:active{transform:scale(.97)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px;margin-top:26px}.choice{position:relative;border:1px solid #d6d7bd;background:linear-gradient(150deg,#fffdf5,#edf3e9);border-radius:22px;padding:19px;text-align:center;transition:.25s;cursor:pointer;min-height:210px}.choice:hover{transform:translateY(-4px);border-color:#b99a50;box-shadow:0 12px 25px #183d3218}.choice.selected{border:2px solid #b68b3d;background:linear-gradient(145deg,#fff4d8,#e6f0e2);box-shadow:0 0 0 4px #d9bf7840}.choice .pic{font-size:3.1rem;display:block;margin:4px 0 12px;animation:bob 3.2s ease-in-out infinite}.choice h3{margin:0 0 8px;color:#244b3b;font-size:1.15rem}.choice p{margin:0;font-size:.92rem;line-height:1.5;color:#68776c}.tick{position:absolute;top:12px;right:14px;color:#477c4f;font-size:1.3rem;opacity:0}.choice.selected .tick{opacity:1}
+.notice{text-align:center;color:var(--muted);font-size:.92rem;margin:18px 0 0}.date-list{display:grid;gap:14px;margin-top:25px}.date-card{background:#f1f5eb;border:1px solid #d4dfce;border-radius:18px;padding:18px}.date-card h3{margin:0 0 12px;color:#315b44}.date-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:.9rem;margin:0 0 6px;color:#526b59}.field input,.field textarea,.field select{width:100%;border:1px solid #c9d5c6;border-radius:12px;padding:11px 12px;background:#fffdf7;color:#294139;outline:none}.field input:focus,.field textarea:focus{border-color:#a8843c;box-shadow:0 0 0 3px #d9bf7833}.food-group{margin:22px 0}.food-group h3{color:#315b44;border-bottom:1px solid #d7dfd1;padding-bottom:8px}.food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.food{display:flex;align-items:center;gap:9px;text-align:left;background:#f2f5eb;border:1px solid #d8dfd1;border-radius:14px;padding:11px;cursor:pointer;min-height:56px}.food:has(input:checked){background:#fff0d0;border-color:#c49a4b}.food input{accent-color:#38684c;width:17px;height:17px;flex:none}.food span{font-size:.95rem}.extra{margin:10px 0 0 25px;display:none}.extra.show{display:block}.extra input{width:100%;border:1px solid #c9d5c6;border-radius:10px;padding:10px;background:#fffdf7}
+textarea{resize:vertical;min-height:130px;line-height:1.6}.final-note{text-align:center;font-size:1.1rem;line-height:1.8}.saved-item{background:#f0f4e9;border:1px solid #d5dfcf;border-radius:16px;padding:16px;margin:12px 0}.saved-item h3{margin:0 0 6px;color:#315b44}.saved-item small{color:#708174}.saved-item pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;line-height:1.5;margin:10px 0 0}.empty{text-align:center;padding:28px;color:#718174}
+footer{text-align:center;color:#728274;font-size:.85rem;margin-top:28px}
+@media(max-width:560px){header{padding:12px 14px}.brand{font-size:.9rem}.admin-link{font-size:.8rem;padding:8px 10px}.date-fields{grid-template-columns:1fr}.panel{border-radius:20px}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<header><div class="brand">✧ Маленькая новогодняя сказка ✧</div><button class="admin-link" id="savedTop" type="button">Сохранённые выборы ♡</button></header>
+<main>
+<section class="page active" id="p0">
+ <div class="hero">
+  <div class="eyebrow">особенное послание для тебя</div>
+  <div class="ornament">🎄 ✨ ❄️</div>
+  <h1>Приветик,<br>моя бусинка!</h1>
+  <p>Я приготовила для тебя маленькое новогоднее волшебство. Устраивайся поудобнее, укутывайся в уют и отправляйся со мной навстречу праздничному настроению.</p>
+  <div class="scene"><span>🕯️</span><span>🎁</span><span>🧸</span><span>🌟</span><span>☃️</span></div>
+  <div class="actions"><button class="btn" data-next="1">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p1">
+ <div class="panel">
+  <div class="eyebrow" style="text-align:center">секретная новогодняя записка</div><h2>Эта сказка — только для тебя 🌲</h2>
+  <div class="scene"><span>🌲</span><span>🧣</span><span>☕</span></div>
+  <div class="branch"><p>Я знаю, что у тебя в этом году совсем не появилось новогоднее настроение…</p><p>Поэтому я решила немного поколдовать и навайбкодила этот сайт специально для тебя.</p><p>Представляешь? Такого маленького новогоднего уголочка больше нет ни у кого — он создан только для моей бусинки. 💚</p><p>А теперь давай вместе придумаем, как вернуть ощущение праздника!</p></div>
+  <div class="actions"><button class="btn" data-next="2">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p2">
+ <div class="panel"><div class="eyebrow" style="text-align:center">выбирай сердцем</div><h2>Как будем поднимать настроение? 🎀</h2><p class="lead">Можно выбрать хоть всё сразу! Никаких ограничений — пусть наша зима будет наполнена приключениями.</p>
+  <div class="cards" id="eventCards"></div><p class="notice">Нажимай на понравившиеся варианты — выбранные карточки загорятся золотистым.</p>
+  <div class="actions"><button class="btn" data-next="3">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p3">
+ <div class="panel"><div class="eyebrow" style="text-align:center">планируем волшебство</div><h2>Когда устроим наши приключения? 🗓️</h2><p class="lead">Для каждого выбранного события можно назначить свою дату и время. Выбирай так, как тебе удобно.</p><div id="dateList" class="date-list"></div><div id="noDates" class="empty" style="display:none">Ты пока не выбрала мероприятия. Вернись на шаг назад и выбери хотя бы одно 💚</div>
+  <div class="actions"><button class="btn light" data-back="2">Назад</button><button class="btn" data-next="4">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p4">
+ <div class="panel"><div class="eyebrow" style="text-align:center">вкусная часть плана</div><h2>Что возьмём вкусненького? 🍪</h2><p class="lead">Выбирай всё, что захочется. А если есть особые пожелания — впиши их в появившиеся окошки.</p><div id="foodList"></div>
+  <div class="actions"><button class="btn light" data-back="3">Назад</button><button class="btn" data-next="5">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p5">
+ <div class="panel"><div class="eyebrow" style="text-align:center">твоё слово — закон</div><h2>Спасибо за все выборы! 💌</h2><div class="scene"><span>🎀</span><span>🍓</span><span>💝</span></div><p class="lead">Я уже радуюсь каждому нашему будущему приключению! Может быть, ты хочешь добавить что-нибудь от себя? Напиши любую идею, пожелание или маленькую просьбу.</p>
+  <div class="field"><label for="ownIdeas">Твои дополнительные пожелания</label><textarea id="ownIdeas" placeholder="А ещё я бы хотела…"></textarea></div>
+  <div class="actions"><button class="btn light" data-back="4">Назад</button><button class="btn" data-next="6">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p6">
+ <div class="panel"><div class="eyebrow" style="text-align:center">от всего сердца</div><h2>Моя бусинка, я тебя очень люблю! ❤️</h2>
+  <div class="scene"><span>🎄</span><span>💗</span><span>🕯️</span><span>❄️</span></div>
+  <p class="final-note">Я тебя очень сильно люблю, моя бусинка, поэтому хочу, чтобы все твои выборы мы исполнили вместе в хорошем новогоднем настроении. Этот сайт был предназначен именно для этого.</p>
+  <p class="final-note">Когда закроешь его, обязательно напиши мне, что всё прошла, и я тогда посмотрю на все ответы и постараюсь исполнить их по максимуму.</p>
+  <p class="final-note">Надеюсь, я всё правильно навайбкодила, и если что-то не так с сайтом, напиши мне, пожалуйста, об этом в следующем разделе. ✨</p>
+  <div class="actions"><button class="btn" data-next="7">Продолжить ✨</button></div>
+ </div>
+</section>
+<section class="page" id="p7">
+ <div class="panel"><div class="eyebrow" style="text-align:center">последняя страничка</div><h2>Расскажешь, как тебе? 🥹</h2><div class="scene"><span>💌</span><span>🧸</span><span>🌟</span></div><p class="lead">Твоё мнение важно для нас! Мне очень хочется узнать, понравился ли тебе сайт, удалось ли почувствовать новогоднее настроение и что можно было бы сделать лучше.</p>
+  <div class="field"><label for="feedback">Напиши всё, что думаешь — можно подробно и совершенно свободно 💚</label><textarea id="feedback" placeholder="Мне очень понравилось… / Я бы добавила…"></textarea></div>
+  <div class="actions"><button class="btn light" data-back="6">Назад</button><button class="btn gold" id="saveBtn">СОХРАНИТЬ 💛</button></div><p class="notice" id="saveStatus"></p>
+ </div>
+</section>
+<section class="page" id="p8">
+ <div class="panel"><div class="eyebrow" style="text-align:center">личный архив волшебства</div><h2>Сохранённые выборы 📜</h2><p class="lead">Ответы, сохранённые в этом браузере, появятся здесь. Можно скачать каждый файл отдельно.</p><div id="savedList"></div>
+  <div class="actions"><button class="btn light" id="backStart">К началу</button><button class="btn" id="downloadAll">Скачать все ответы</button></div><p class="notice">Это локальный архив данного браузера. Он не синхронизируется автоматически с другими устройствами.</p>
+ </div>
+</section>
+<footer>Сделано с любовью, снежинками и капелькой новогоднего волшебства ✨</footer>
+</main>
+<script>
+const events=[
+ {id:"rink",name:"Поход на каток",pic:"⛸️",desc:"Лёд, огоньки, смех и что-нибудь согревающее после катания."},
+ {id:"village",name:"Поездка к моей бабушке в деревню",pic:"🏡",desc:"Зимняя деревня, уютный дом и бабушкины вкусности."},
+ {id:"photos",name:"Встреча у меня дома с новогодней фотосессией",pic:"📸",desc:"Красивые фотографии, гирлянды и домашняя атмосфера."},
+ {id:"cinema",name:"Поход в кино",pic:"🎬",desc:"Устроим маленький кинопраздник с вкусняшками."},
+ {id:"tea",name:"Домашняя чайная церемония",pic:"🍵",desc:"Тёплый чай, спокойствие и душевные разговоры."}
+];
+const food={
+ rink:{drink:["Глинтвейн","Кофе","Чай"],eat:["Круглые пончики","Выпечка","Шаурма","Хот-дог","Шашлык"]},
+ village:{drink:["Алкоголь","Энергетик","Газява"],eat:["Бабушкины вкусности","Снеки","Сладости","Мороженое"]},
+ photos:{drink:["Чай","Кофе","Энергетик"],eat:["Снеки","Выпечка","Сладости"]},
+ cinema:{drink:["Газява","Энергетик"],eat:["Попкорн","Снеки","Бургер Кинг"]},
+ tea:{drink:["Чай","Вода"],eat:["Снеки","Сладости"]}
+};
+const state={selected:[],dates:{},food:{},ownIdeas:"",feedback:""};
+const $=s=>document.querySelector(s);
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function show(n){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));$("#p"+n).classList.add("active");window.scrollTo({top:0,behavior:"smooth"});if(n===3)renderDates();if(n===4)renderFood();if(n===8)renderSaved();}
+document.querySelectorAll("[data-next]").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.next)));
+document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.back)));
+$("#savedTop").addEventListener("click",()=>show(8));
+$("#backStart").addEventListener("click",()=>show(0));
+function renderEvents(){
+ $("#eventCards").innerHTML=events.map(e=>`<div class="choice ${state.selected.includes(e.id)?"selected":""}" data-event="${e.id}" role="button" tabindex="0" aria-pressed="${state.selected.includes(e.id)}"><span class="tick">✓</span><span class="pic">${e.pic}</span><h3>${e.name}</h3><p>${e.desc}</p></div>`).join("");
+ document.querySelectorAll("[data-event]").forEach(c=>{const toggle=()=>{const id=c.dataset.event;state.selected.includes(id)?state.selected=state.selected.filter(x=>x!==id):state.selected.push(id);renderEvents()};c.addEventListener("click",toggle);c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}})});
+}
+function renderDates(){
+ const chosen=events.filter(e=>state.selected.includes(e.id));$("#noDates").style.display=chosen.length?"none":"block";
+ $("#dateList").innerHTML=chosen.map(e=>{const d=state.dates[e.id]||{};return `<div class="date-card"><h3>${e.pic} ${e.name}</h3><div class="date-fields"><div class="field"><label>Дата</label><input type="date" data-date="${e.id}" value="${safe(d.date||"")}"></div><div class="field"><label>Время</label><input type="time" data-time="${e.id}" value="${safe(d.time||"")}"></div></div></div>`}).join("");
+ document.querySelectorAll("[data-date]").forEach(x=>x.addEventListener("change",()=>{state.dates[x.dataset.date]??={};state.dates[x.dataset.date].date=x.value}));
+ document.querySelectorAll("[data-time]").forEach(x=>x.addEventListener("change",()=>{state.dates[x.dataset.time]??={};state.dates[x.dataset.time].time=x.value}));
+}
+function foodKey(id,kind,item){return id+"|"+kind+"|"+item}
+function renderFood(){
+ const chosen=events.filter(e=>state.selected.includes(e.id));
+ if(!chosen.length){$("#foodList").innerHTML='<div class="empty">Сначала выбери хотя бы одно приключение 💚</div>';return}
+ let html="";
+ chosen.forEach(e=>{
+  html+=`<div class="food-group"><h3>${e.pic} ${e.name}</h3>`;
+  ["drink","eat"].forEach(kind=>{
+   html+=`<h4>${kind==="drink"?"Напитки":"Еда и вкусности"}</h4><div class="food-grid">`;
+   food[e.id][kind].forEach(item=>{
+    const key=foodKey(e.id,kind,item),v=state.food[key]||{};
+    html+=`<label class="food"><input type="checkbox" data-food="${safe(key)}" ${v.checked?"checked":""}><span>${item}</span></label>`;
+   });
+   html+='</div>';
+   food[e.id][kind].forEach(item=>{
+    const key=foodKey(e.id,kind,item),v=state.food[key]||{};
+    let special="";
+    if(item==="Алкоголь")special="Какой именно алкоголь хочешь?";
+    else if(item==="Энергетик"&&e.id==="village")special="Какой энергетик хочешь?";
+    else if(item==="Газява")special="Какую газировку хочешь?";
+    else if(item==="Бабушкины вкусности")special="Что именно из бабушкиных вкусностей?";
+    if(special) html+=`<div class="extra ${v.checked?"show":""}" id="extra-${encodeURIComponent(key)}"><input data-detail="${safe(key)}" placeholder="${special}" value="${safe(v.detail||"")}"></div>`;
+    else if(item==="Мороженое") html+=`<div class="extra ${v.checked?"show":""}" id="extra-${encodeURIComponent(key)}"><label class="field"><span>🍦 Как поступим?</span><select data-ice="${safe(key)}"><option value="">Выбери вариант</option><option ${v.detail==="Сделать самостоятельно"?"selected":""}>Сделать самостоятельно</option><option ${v.detail==="Просто купить"?"selected":""}>Просто купить</option></select></label></div>`;
+   });
+  });
+  html+='</div>';
+ });
+ $("#foodList").innerHTML=html;
+ document.querySelectorAll("[data-food]").forEach(x=>x.addEventListener("change",()=>{const k=x.dataset.food;state.food[k]??={};state.food[k].checked=x.checked;const ex=document.getElementById("extra-"+encodeURIComponent(k));if(ex)ex.classList.toggle("show",x.checked)}));
+ document.querySelectorAll("[data-detail]").forEach(x=>x.addEventListener("input",()=>{state.food[x.dataset.detail]??={};state.food[x.dataset.detail].detail=x.value}));
+ document.querySelectorAll("[data-ice]").forEach(x=>x.addEventListener("change",()=>{state.food[x.dataset.ice]??={};state.food[x.dataset.ice].detail=x.value}));
+}
+function buildText(entry){
+ const lines=["НОВОГОДНИЕ ВЫБОРЫ МОЕЙ БУСИНКИ","Дата сохранения: "+new Date(entry.savedAt).toLocaleString("ru-RU"),""];
+ lines.push("МЕРОПРИЯТИЯ:");
+ if(!entry.selected.length)lines.push("— Не выбраны");
+ entry.selected.forEach(id=>{const e=events.find(x=>x.id===id),d=entry.dates[id]||{};lines.push("• "+e.name);lines.push("  Дата: "+(d.date||"не выбрана"));lines.push("  Время: "+(d.time||"не выбрано"));});
+ lines.push("","ЕДА И НАПИТКИ:");
+ const selectedFood=Object.entries(entry.food).filter(([k,v])=>v.checked);
+ if(!selectedFood.length)lines.push("— Не выбраны");
+ selectedFood.forEach(([k,v])=>{const [id,kind,item]=k.split("|");const e=events.find(x=>x.id===id);lines.push("• "+e.name+" — "+item+(v.detail?" ("+v.detail+")":""));});
+ lines.push("","ДОПОЛНИТЕЛЬНЫЕ ПОЖЕЛАНИЯ:",entry.ownIdeas||"Не добавлены","", "МНЕНИЕ О САЙТЕ:",entry.feedback||"Не оставлено");
+ return lines.join("\n");
+}
+function save(){
+ state.ownIdeas=$("#ownIdeas").value;state.feedback=$("#feedback").value;
+ const entry={...JSON.parse(JSON.stringify(state)),savedAt:new Date().toISOString(),id:(crypto.randomUUID?crypto.randomUUID():String(Date.now()))};
+ const all=JSON.parse(localStorage.getItem("winterChoices")||"[]");all.push(entry);localStorage.setItem("winterChoices",JSON.stringify(all));
+ const blob=new Blob(["\ufeff"+buildText(entry)],{type:"text/plain;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="novogodnie_vybory_"+new Date().toISOString().slice(0,10)+".txt";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+ $("#saveStatus").textContent="Ура! Твои ответы сохранены в этом браузере, а TXT-файл скачивается. Спасибо, бусинка! 💛";
+}
+$("#saveBtn").addEventListener("click",save);
+function renderSaved(){
+ const all=JSON.parse(localStorage.getItem("winterChoices")||"[]").slice().reverse();
+ $("#savedList").innerHTML=all.length?all.map((e,i)=>`<div class="saved-item"><h3>Выбор №${all.length-i}</h3><small>${new Date(e.savedAt).toLocaleString("ru-RU")}</small><pre>${safe(buildText(e))}</pre><div class="actions"><button class="btn light" data-download="${e.id}">Скачать TXT</button></div></div>`).join(""):'<div class="empty">Пока здесь пусто. Когда бусинка нажмёт «СОХРАНИТЬ», её ответы появятся в этом разделе. ❄️</div>';
+ document.querySelectorAll("[data-download]").forEach(b=>b.addEventListener("click",()=>{const e=all.find(x=>x.id===b.dataset.download);if(!e)return;const u=URL.createObjectURL(new Blob(["\ufeff"+buildText(e)],{type:"text/plain;charset=utf-8"}));const a=document.createElement("a");a.href=u;a.download="novogodnie_vybory.txt";a.click();URL.revokeObjectURL(u)}));
+}
+$("#downloadAll").addEventListener("click",()=>{const all=JSON.parse(localStorage.getItem("winterChoices")||"[]");if(!all.length)return;const txt=all.map((e,i)=>"========== ВАРИАНТ "+(i+1)+" ==========\n"+buildText(e)).join("\n\n");const u=URL.createObjectURL(new Blob(["\ufeff"+txt],{type:"text/plain;charset=utf-8"}));const a=document.createElement("a");a.href=u;a.download="vse_novogodnie_vybory.txt";a.click();URL.revokeObjectURL(u)});
+function makeSnow(){const box=$("#snow");for(let i=0;i<48;i++){const f=document.createElement("span");f.className="flake";f.textContent=["❄","✧","❅"][i%3];f.style.left=Math.random()*100+"%";f.style.fontSize=(8+Math.random()*14)+"px";f.style.animationDuration=(7+Math.random()*13)+"s";f.style.animationDelay=(-Math.random()*18)+"s";box.appendChild(f)}}
+makeSnow();renderEvents();
+</script>
+</body>
+</html>
